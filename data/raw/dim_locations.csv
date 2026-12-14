@@ -1,0 +1,7 @@
+location_id,office_name,region,country,employee_count
+LOC-01,Bengaluru HQ, south ,India,450
+LOC-02,Mumbai Hub,West,India,320
+LOC-03,Delhi NCR Office,NORTH,India,280
+LOC-04,Kolkata Center,East,India,160
+LOC-05,Indore Operations,Central,India,140
+LOC-06,Remote Workforce,Remote,India,250

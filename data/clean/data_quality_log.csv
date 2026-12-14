@@ -1,0 +1,15 @@
+issue,rule_applied,rows_affected
+dim_locations: inconsistent region text,Trim leading/trailing spaces and convert region to Title Case,2
+dim_categories: inconsistent category text,Trim spaces and standardize category names to canonical labels,2
+"dim_agents: messy agent_name, tier, or region text","Collapse multiple spaces in agent_name, uppercase tier, and Title Case region",5
+fact_tickets: exact duplicate rows,Keep first occurrence of each exact duplicate ticket row and log removed count,25
+fact_tickets: inconsistent priority labels,"Trim spaces, normalize case, and map abbreviations (e.g., Med -> Medium)",180
+fact_tickets: missing channel values,Fill missing channel values with 'Unknown' to retain all ticket rows,30
+fact_tickets: inconsistent channel labels,"Trim spaces and map synonymous channel names (e.g., e-mail -> Email, self-service -> Portal)",160
+fact_tickets: inconsistent status labels,"Trim spaces and map status variants (e.g., in_progress -> In Progress)",150
+fact_tickets: missing agent_id,Assign missing agent_id to sentinel 'AGT-000' (Unassigned Queue) to preserve foreign-key integrity,35
+fact_tickets: negative resolution_hours or resolved_at < created_at,Take absolute resolution_hours and recompute resolved_at = created_at + resolution_hours,18
+fact_tickets: missing resolution_hours on closed/resolved tickets,Calculate resolution_hours from (resolved_at - created_at) in hours,25
+fact_tickets: negative first_response_mins,Replace negative first_response_mins with the valid median for that ticket priority,22
+fact_tickets: missing first_response_mins,Impute missing first_response_mins with the valid median for that ticket priority,60
+fact_tickets: out-of-range csat_score (< 1 or > 5),Set invalid out-of-range CSAT scores to NULL so averages stay valid and ticket rows are preserved,28

@@ -1,0 +1,11 @@
+category,channel,closed_tickets,sla_breaches,sla_breach_rate_pct,reopen_rate_pct,avg_csat
+Network & VPN,Email,146,99,67.81,12.33,3.6
+Network & VPN,Chat,106,69,65.09,15.09,3.69
+Hardware & Peripherals,Email,122,78,63.93,15.57,3.76
+Hardware & Peripherals,Chat,90,52,57.78,10.0,3.69
+Network & VPN,Phone,75,42,56.0,9.33,3.73
+Network & VPN,Portal,231,117,50.65,11.26,3.76
+Software & Email,Email,144,69,47.92,18.06,3.72
+Hardware & Peripherals,Phone,65,30,46.15,12.31,3.75
+Security & Endpoint,Email,66,30,45.45,12.12,3.76
+Hardware & Peripherals,Portal,190,74,38.95,7.37,3.83

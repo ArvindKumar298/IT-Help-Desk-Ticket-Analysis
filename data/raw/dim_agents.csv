@@ -1,0 +1,31 @@
+agent_id,agent_name,tier,team,region,hire_date,is_active
+AGT-001,  Aarav   Sharma ,L1,Service Desk L1,South,2020-05-27,1
+AGT-002,Priya Verma,l1,Service Desk L1,West,2023-03-20,1
+AGT-003,Rohan Patel,L1,Service Desk L1,north ,2022-09-22,1
+AGT-004,Neha Iyer,L1,Service Desk L1,East,2021-11-03,1
+AGT-005,Vikram Nair,L1,Service Desk L1,Central,2021-10-25,1
+AGT-006,Ananya Reddy,L1,Service Desk L1,Remote,2023-07-25,1
+AGT-007,Karan Gupta,L1,Service Desk L1,South,2020-05-22,1
+AGT-008,Sneha Mehta,L1,Service Desk L1,WEST,2022-11-26,1
+AGT-009,Arjun Joshi,L1,Service Desk L1,North,2020-11-12,1
+AGT-010,Divya Kulkarni,L1,Service Desk L1,East,2020-06-04,1
+AGT-011,Siddharth Rao,L1,Service Desk L1,Central,2022-03-14,1
+AGT-012,Pooja Singh,L1,Service Desk L1,Remote,2024-01-17,1
+AGT-013,Rahul Kapoor,L1,Service Desk L1,South,2023-01-22,1
+AGT-014,Meera Das,L1,Service Desk L1,West,2023-03-01,1
+AGT-015,Aditya Bhat,L1,Service Desk L1,North,2022-12-26,1
+AGT-016,Kavya Sharma,L1,Service Desk L1,East,2023-04-08,1
+AGT-017,Nikhil Verma, l2 ,Infrastructure & Desktop,Central,2022-02-22,1
+AGT-018,Riya Patel,L2,Infrastructure & Desktop,Remote,2020-07-25,1
+AGT-019,Varun Iyer,L2,Infrastructure & Desktop,South,2023-06-27,1
+AGT-020,Ishita Nair,L2,Infrastructure & Desktop,West,2021-11-20,1
+AGT-021,Manish Reddy,L2,Infrastructure & Desktop,North,2022-02-03,1
+AGT-022,Tanvi Gupta,L2,Infrastructure & Desktop,East,2021-07-24,1
+AGT-023,Suresh Mehta,L2,Infrastructure & Desktop,Central,2020-10-14,1
+AGT-024,Shreya Joshi,L2,Infrastructure & Desktop,Remote,2023-11-05,1
+AGT-025,Deepak Kulkarni,L2,Infrastructure & Desktop,South,2023-04-01,1
+AGT-026,Nandini Rao,L3,App & Security Eng,West,2022-09-06,1
+AGT-027,Gaurav Singh,L3,App & Security Eng,North,2021-09-09,1
+AGT-028,Aditi Kapoor,L3,App & Security Eng,East,2023-06-02,1
+AGT-029,Pranav Das,L3,App & Security Eng,Central,2022-04-12,1
+AGT-030,Swati Bhat,L3,App & Security Eng,Remote,2021-11-10,1

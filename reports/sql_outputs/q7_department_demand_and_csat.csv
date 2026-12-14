@@ -1,0 +1,7 @@
+requester_dept,total_tickets,high_critical_pct,avg_resolution_hours,sla_compliance_pct,avg_csat,csat_health_band
+Engineering,690,39.28,20.98,65.36,3.92,Watch
+Sales,539,40.07,20.13,63.74,3.91,Watch
+Operations,414,39.37,24.17,65.21,3.91,Watch
+Finance,334,35.33,23.11,61.68,3.89,Watch
+HR,275,35.27,22.1,61.15,3.85,Watch
+Marketing,248,43.15,21.16,60.33,3.88,Watch

@@ -1,0 +1,5 @@
+priority,sla_target_hours,total_tickets,within_sla_count,breached_sla_count,in_flight_count,sla_compliance_pct,avg_first_response_mins,avg_resolution_hours
+Critical,4,278,140,123,15,53.23,13.1,4.67
+High,8,694,356,304,34,53.94,25.9,9.16
+Medium,24,1020,608,369,43,62.23,58.4,23.21
+Low,72,508,411,74,23,84.74,100.7,45.18

@@ -1,0 +1,13 @@
+category,subcategory,default_tier,total_tickets,closed_tickets,sla_breaches,sla_breach_rate_pct,share_of_all_breaches_pct,avg_resolution_hours
+Network & VPN,VPN Connectivity,L2,473,449,276,61.47,31.72,24.1
+Hardware & Peripherals,Laptop / Battery Issue,L2,246,240,111,46.25,12.76,27.04
+Hardware & Peripherals,Monitor / Dock Issue,L1,143,132,68,51.52,7.82,26.77
+Software & Email,Microsoft 365 / Email,L1,239,224,62,27.68,7.13,24.66
+Hardware & Peripherals,Printer / Scanner,L1,106,100,59,59.0,6.78,28.43
+Network & VPN,Wi-Fi / LAN Outage,L2,123,116,57,49.14,6.55,23.92
+Software & Email,Software Installation,L1,188,184,48,26.09,5.52,21.59
+Access & Identity,Password / MFA Reset,L1,363,346,45,13.01,5.17,15.74
+Software & Email,ERP / Internal Tools,L3,140,133,43,32.33,4.94,21.87
+Security & Endpoint,OS Patching / Blue Screen,L2,143,138,40,28.99,4.6,15.99
+Security & Endpoint,Antivirus / Phishing Alert,L3,117,114,32,28.07,3.68,15.86
+Access & Identity,Role & App Access,L1,219,209,29,13.88,3.33,16.89

@@ -1,0 +1,7 @@
+region,office_name,employee_count,total_tickets,tickets_per_employee,avg_resolution_hours,sla_compliance_pct,reopen_rate_pct,avg_csat
+Remote,Remote Workforce,250,524,2.1,27.78,48.01,10.76,3.73
+East,Kolkata Center,160,277,1.73,24.94,51.7,11.32,3.81
+Central,Indore Operations,140,232,1.66,20.22,62.56,9.69,3.99
+West,Mumbai Hub,320,462,1.44,21.04,67.81,10.96,3.91
+North,Delhi NCR Office,280,385,1.38,18.61,68.6,9.09,3.99
+South,Bengaluru HQ,450,620,1.38,18.21,76.1,8.81,3.98
